@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prama League — a football fantasy manager game: pick a club and formation, play a 20-match season, trade players, win trophies.">
+  <title>Prama League — Football Fantasy Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="start">
+  <header class="topbar">
+    <a class="brand" href="index.html">
+      <span class="brand__ball" aria-hidden="true"></span>
+      <span class="brand__name">Prama League</span>
+      <span class="brand__tag">Football Fantasy Manager</span>
+    </a>
+    <nav class="brand__links" aria-label="Pages">
+      <a href="index.html" aria-current="page">Start</a>
+      <a href="game.html">My club</a>
+    </nav>
+  </header>
+
+  <main id="startMain" class="start-main" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>Prama League. Every club, player and result is fictional. Your career is saved in this browser only.</p>
+    <p class="footer__fine">20 clubs · 20 matchdays · 3 tactics · 1 Golden Boot</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

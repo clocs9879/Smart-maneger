@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prama League club hub: tactics, live match commentary, squad, transfer market, league table, top scorers and Trophy Hall.">
+  <title>My Club — Prama League</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="game">
+  <header class="topbar topbar--game">
+    <a class="brand" href="index.html">
+      <span class="brand__ball" aria-hidden="true"></span>
+      <span class="brand__name">Prama League</span>
+    </a>
+    <div id="topbarInfo" class="topbar__info"></div>
+    <nav class="brand__links" aria-label="Pages">
+      <a href="index.html">Start page</a>
+    </nav>
+  </header>
+
+  <nav id="tabs" class="tabs" aria-label="Club sections"></nav>
+
+  <main id="gameMain" class="game-main" aria-live="polite"></main>
+
+  <footer class="footer">
+    <p>Prama League. Progress saves automatically in this browser. Resetting the career lives in the Trophies tab.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="modalRoot"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
